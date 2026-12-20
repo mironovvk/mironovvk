@@ -78,7 +78,3 @@
 ![Postman](https://img.shields.io/badge/Postman-FF6C37.svg?style=for-the-badge&logo=postman&logoColor=FFFFFF)
 
 </details>
-
-<!-- ## Freelance -->
-![Upwork](https://img.shields.io/badge/Upwork-6FDA44.svg?style=for-the-badge&logo=upwork&logoColor=FFFFFF)
-![Freelancer](https://img.shields.io/badge/Freelancer-29B2FE.svg?style=for-the-badge&logo=freelancer&logoColor=FFFFFF)
