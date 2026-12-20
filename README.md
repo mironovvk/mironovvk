@@ -1,6 +1,5 @@
 
-# Hi there, I'm [Kirussia](https://github.com/mironovvk) 
-![](https://github.com/blackcater/blackcater/raw/main/images/Hi.gif) 
+# Hi there, I'm [Kirussia](https://github.com/mironovvk)
 
 💻 Full-stack developer building web and mobile applications.
 
